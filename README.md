@@ -20,9 +20,14 @@ Working now:
 - Shared bot interface contract
 
 Still incomplete:
-- Bot implementations remain stubs returning `0.0`
-- Comprehensive unit tests are not yet implemented
-- Input validation and error handling are pending
+- Luis and Marco bot implementations remain stubs returning `0.0`
+- Comprehensive tests across all bots are not yet implemented
+- A shared input and error contract is still pending
+
+Calileus's bot evaluates arithmetic expressions with operator precedence,
+parentheses, unary signs, and decimal/scientific literals. It rejects malformed
+expressions and division by zero. See `IMPLEMENTATION_STATUS.md` for current
+coverage and remaining work.
 
 Current implementation details: [IMPLEMENTATION_STATUS.md](IMPLEMENTATION_STATUS.md)  
 Historical notes (brief only): [CHANGELOG.md](CHANGELOG.md)

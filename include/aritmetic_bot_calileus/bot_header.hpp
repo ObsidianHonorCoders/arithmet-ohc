@@ -19,7 +19,8 @@ namespace calileus_aritmetic_bot
   /// @brief  Calculates the result of a mathematical expression.
   /// @param  expression String containing the mathematical expression to evaluate.
   /// @return Double value representing the result of the calculation.
-  /// @note   Currently returns 0.0 as a placeholder implementation.
+  /// @throws std::invalid_argument when the expression is malformed.
+  /// @throws std::domain_error when the expression divides by zero.
   double calculate(std::string expression);
 }
 

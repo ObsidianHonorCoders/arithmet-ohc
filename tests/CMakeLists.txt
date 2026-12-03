@@ -19,6 +19,7 @@ include(GoogleTest)
 
 add_executable("test_${EXE_NAME}"
     test_smoke.cpp
+    test_calileus_bot.cpp
 )
 
 target_link_libraries("test_${EXE_NAME}" PRIVATE
